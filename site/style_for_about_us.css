@@ -1,0 +1,16 @@
+.about-us-placeholder {
+  max-width: min(920px, calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right)));
+  margin: 32px auto 40px;
+  padding: 36px;
+  border-radius: 18px;
+  border: 1px solid #d7e7f8;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 16px 30px rgba(8, 35, 63, 0.12);
+}
+
+@media (max-width: 640px) {
+  .about-us-placeholder {
+    margin: 16px 12px 32px;
+    padding: 18px;
+  }
+}

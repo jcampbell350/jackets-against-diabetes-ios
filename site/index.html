@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#070f1d">
+    <meta name="apple-mobile-web-app-title" content="Jackets Against Diabetes">
+    <link rel="stylesheet" href="style_common.css">
+    <link rel="stylesheet" href="style_for_index.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <title>Main Page</title>
+
+    <script>
+      $(function() {
+        // Hover tooltips for mouse/trackpad only; touch devices use the tap tooltips in theme-toggle.js
+        if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+        $(document).tooltip({
+          track: false,
+          position: {
+            my: "center bottom",
+            at: "center top-15"
+          }
+        });
+      });
+    </script>
+    <style>
+      label {
+        display: inline-block;
+        width: 5em;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar section-content">
+        <a href="index.html" class="nav-logo">
+          <h2 class="logo-text">💉Home</h2>
+        </a>
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="ozempic.html" class="nav-link">Ozempic</a></li>
+          <li class="nav-item"><a href="learn_more.html" class="nav-link">Learn More</a></li>
+          <li class="nav-item"><a href="causes_and_rf.html" class="nav-link">Causes and RF</a></li>
+          <li class="nav-item"><a href="living_with.html" class="nav-link">Living With Diabetes</a></li>
+          <!-- <li class="nav-item"><a href="about_us.html" class="nav-link">About Us</a></li> -->
+        </ul>
+        <button class="theme-toggle-btn" type="button" aria-label="Switch theme">Light Mode</button>
+      </nav>
+    </header>
+
+    <div class="light-bar"></div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="section-content">
+          <div class="hero-details">
+            <h2 class="title">Jackets Against Diabetes:</h2>                    
+            <p class="description">
+              This site is dedicated to informing all-patients, loved ones, and knowledge seekers about one of the most prominent diseases in the world, diabetes. </p>
+            <p class="description">Here, you can explore both Type 1 and Type 2 diabetes by examining causes, disparities, innovations, treatment options, and more. Our goal is to educate and empower individuals and families affected by diabetes with research-based, digestible information. </p>
+          </div>
+          <div class="hero-image-wrapper">
+            <img src="./Images/Index/temp_diabetes_image_3.png" alt="Hero" class="hero-image">
+          </div>
+        </div>
+      </section>
+
+      <!-- What Is Diabetes Section -->
+      <section class="diabetes-section">
+        <div class="diabetes-details">
+          <h2 class="d-title">What Is Diabetes?</h2>
+          <p class="d-description">
+            “Diabetes is a chronic, metabolic disease characterized by elevated levels of blood glucose (or blood sugar), which leads over time to serious damage to the heart, blood vessels, eyes, kidneys and nerves.”
+          </p>
+          <p class="d-subtitle">
+            - (World Health Organization [WHO], n.d.)
+          </p>
+        </div>
+      </section>
+
+      <!-- Image Section -->
+      <section class="image-section">
+        <div class="image-card">
+          <a href="learn_more.html">
+            <img src="./Images/Index/confused_image.jpg" alt="Image 1 description"/>
+          </a>
+          <p class="caption">Have you or a 
+            <span title="Testing jquery out.">
+              loved
+            </span> 
+            
+            one recently received a diabetes diagnosis? Are you confused about all the tests and terms you've been hearing? 
+            <br>Well, we've got you covered!</p>
+        </div>
+        <div class="image-card">
+          <a href="causes_and_rf.html">
+              <img src="./Images/Index/dominoes.jpg" alt="Image 1 description"/>
+          </a>
+          <p class="caption">Have you wondered what causes diabetes? Have you wondered if any of your habits could be contributing
+            to your risk of getting diabetes? <br> Click here to read all about it!
+          </p>
+        </div>
+        <div class="image-card">
+          <a href="living_with.html">
+            <img src="./Images/Index/living_with_art.jpg" alt="Image 1 description"/>
+          </a>
+          <p class="caption">Have you wondered how someone's life would change when they receive their diabetes diagnosis? Have you wondered
+            what the future of diabetes looks like? <br> See how people manage, thrive, and look ahead with confidence!
+          </p>
+        </div>
+      </section>
+    </main>
+    <script src="theme-toggle.js"></script>
+  </body>
+</html>

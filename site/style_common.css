@@ -1,0 +1,433 @@
+strong,
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overflow-x: clip;
+  color-scheme: dark;
+}
+
+html.light-mode {
+  color-scheme: light;
+}
+
+:root {
+  --white-color: #ffffff;
+  --dark-color: #1e293b;
+  --black-color: #020617;
+  --primary-color: #0f3a66;
+  --primary-color-darker: #08233f;
+  --secondary-color: #2ea9df;
+  --dark-blue: #0b2f59;
+  --surface-color: #f4f8fd;
+  --surface-accent: #e9f3ff;
+
+  --font-size-s: 0.9rem;
+  --font-size-n: 1rem;
+  --font-size-m: 1.12rem;
+  --font-size-l: 1.5rem;
+  --font-size-xl: 2rem;
+  --font-size-xxl: 2.3rem;
+  --font-size-xxxl: 2.8rem;
+
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --border-radius-s: 10px;
+  --border-radius-m: 999px;
+  --border-radius-circle: 50%;
+  --site-max-width: 1220px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #e6eef8;
+  background: radial-gradient(circle at 10% 20%, #1c3f70 0%, #0f1f38 40%, #070f1d 100%);
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-wrap: break-word;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+body.light-mode {
+  color: #1e293b;
+  background: radial-gradient(circle at 10% 20%, #e6f0fb 0%, #dbe9f7 45%, #cfe0f2 100%);
+}
+
+body.light-mode header {
+  background: rgba(248, 250, 252, 0.95);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.14);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+}
+
+body.light-mode .navbar .nav-logo .logo-text {
+  color: #0f172a;
+}
+
+body.light-mode .navbar .nav-menu .nav-link {
+  background: linear-gradient(120deg, rgba(37, 99, 235, 0.15), rgba(20, 184, 166, 0.12));
+  border: 1px solid rgba(37, 99, 235, 0.26);
+  color: #0f172a;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.light-mode .navbar .nav-menu .nav-link:hover {
+    color: #052736;
+  }
+}
+
+body.light-mode .light-bar {
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.05) 0%,
+    rgba(59, 130, 246, 0.22) 50%,
+    rgba(16, 185, 129, 0.05) 100%
+  );
+}
+
+body.light-mode .hero-section,
+body.light-mode .intro-section,
+body.light-mode .swiper-section,
+body.light-mode .swiper-section-risks,
+body.light-mode .info-section,
+body.light-mode .diabetes-details,
+body.light-mode .hero-section .hero-details,
+body.light-mode .image-card,
+body.light-mode .glossary-section,
+body.light-mode .intro-text,
+body.light-mode details,
+body.light-mode details[open],
+body.light-mode .flip-card-back {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(241, 245, 249, 0.96)) !important;
+  color: #1e293b !important;
+  border-color: rgba(30, 64, 175, 0.2) !important;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1) !important;
+}
+
+body.light-mode .hero-section .hero-details .title,
+body.light-mode .hero-section .hero-details .description,
+body.light-mode .d-title,
+body.light-mode .d-description,
+body.light-mode .d-subtitle,
+body.light-mode .caption,
+body.light-mode .text-box-header,
+body.light-mode .text-box p,
+body.light-mode .swiper-title,
+body.light-mode .swiper-title-risks,
+body.light-mode .swiper-title-description,
+body.light-mode .swiper-title-description-risks,
+body.light-mode .info-section h2,
+body.light-mode .glossary-section h3 {
+  color: #1e293b !important;
+}
+
+body.light-mode .ui-tooltip {
+  background: #ffffff;
+  color: #1f2937;
+  border-color: #cbd5e1;
+}
+
+.theme-toggle-btn {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(125, 211, 252, 0.38);
+  background: linear-gradient(120deg, rgba(59, 130, 246, 0.24), rgba(20, 184, 166, 0.2));
+  color: #e0f2fe;
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1;
+  overflow: hidden;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .theme-toggle-btn:hover {
+    transform: translateY(calc(-50% - 1px));
+    box-shadow: 0 10px 20px rgba(45, 212, 191, 0.24);
+  }
+}
+
+body.light-mode .theme-toggle-btn {
+  color: #0f172a;
+  border-color: rgba(37, 99, 235, 0.28);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: -apple-system, BlinkMacSystemFont, "Poppins", "Segoe UI", Arial, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+.section-content {
+  margin: 0 auto;
+  padding: 0 max(24px, env(safe-area-inset-right)) 0 max(24px, env(safe-area-inset-left));
+  max-width: var(--site-max-width);
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  z-index: 20;
+  padding-top: env(safe-area-inset-top);
+  background: rgba(2, 8, 23, 0.9);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow: 0 16px 36px rgba(2, 8, 23, 0.45);
+}
+
+header .navbar {
+  display: flex;
+  padding: 14px 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  position: relative;
+  padding-right: 80px;
+}
+
+.navbar .nav-logo .logo-text {
+  color: var(--white-color);
+  font-size: clamp(1.3rem, 1rem + 0.8vw, var(--font-size-xl));
+  font-weight: var(--font-weight-bold);
+}
+
+.navbar .nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.navbar .nav-menu .nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-weight: var(--font-weight-medium);
+  color: var(--white-color);
+  background: linear-gradient(120deg, rgba(59, 130, 246, 0.22), rgba(20, 184, 166, 0.18));
+  border: 1px solid rgba(125, 211, 252, 0.32);
+  border-radius: var(--border-radius-m);
+  transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .navbar .nav-menu .nav-link:hover {
+    background: linear-gradient(120deg, #38bdf8, #2dd4bf);
+    border-color: transparent;
+    color: #052736;
+    box-shadow: 0 12px 24px rgba(45, 212, 191, 0.32);
+  }
+}
+
+.navbar .nav-menu .nav-link:active {
+  background: linear-gradient(120deg, #38bdf8, #2dd4bf);
+  border-color: transparent;
+  color: #052736;
+}
+
+.light-bar {
+  height: 84px;
+  background: linear-gradient(
+    to right,
+    rgba(56, 189, 248, 0.05) 0%,
+    rgba(56, 189, 248, 0.34) 50%,
+    rgba(45, 212, 191, 0.05) 100%
+  );
+  box-shadow: 0 0 35px rgba(45, 212, 191, 0.2);
+  position: relative;
+  z-index: 4;
+}
+
+.ui-tooltip {
+  position: absolute;
+  z-index: 50;
+}
+
+.ios-tooltip {
+  position: fixed;
+  z-index: 40;
+  max-width: min(280px, calc(100vw - 24px));
+  background: #ffffff;
+  color: #1f2937;
+  border: 1px solid #cfd8e3;
+  padding: 12px 16px;
+  border-radius: 10px;
+  line-height: 1.4;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+main,
+section,
+.content-container,
+.content-split,
+.swiper-section,
+.swiper-section-risks {
+  position: relative;
+}
+
+/* Touch devices (iPhone, and iPad in any orientation): a sticky header never
+   covers page content, even when the nav links wrap onto two lines. */
+@media (hover: none) and (pointer: coarse) {
+  header {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+  }
+
+  .light-bar {
+    height: 14px;
+  }
+
+  /* iOS only fires taps on non-link elements that look clickable. */
+  .touch-tooltips [title] {
+    cursor: pointer;
+    text-decoration: underline dotted;
+    text-underline-offset: 3px;
+    -webkit-tap-highlight-color: rgba(56, 189, 248, 0.2);
+  }
+
+  .touch-tooltips a[title],
+  .touch-tooltips button[title] {
+    text-decoration: none;
+  }
+}
+
+@media (max-width: 980px) {
+  header {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+  }
+
+  header .navbar {
+    padding: 10px 0 12px;
+    padding-right: 0;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .navbar .nav-logo {
+    flex: 1 1 auto;
+  }
+
+  .navbar .nav-menu {
+    order: 3;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .navbar .nav-menu .nav-link {
+    width: 100%;
+    min-height: 44px;
+    text-align: center;
+    line-height: 1.2;
+    padding: 10px 12px;
+  }
+
+  .theme-toggle-btn {
+    position: static;
+    transform: none;
+    flex: 0 0 44px;
+    margin-left: auto;
+  }
+
+  .theme-toggle-btn:hover {
+    transform: none;
+  }
+
+  .light-bar {
+    height: 14px;
+  }
+}
+
+@media (max-width: 980px) and (max-height: 500px) {
+  .navbar .nav-menu {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .navbar .nav-menu::-webkit-scrollbar {
+    display: none;
+  }
+
+  .navbar .nav-menu .nav-link {
+    width: auto;
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .section-content {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+}
